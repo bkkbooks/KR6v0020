@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR6v0020/v1
+canonical_location: https://kanripo.org/bkk/KR6v0020/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大般涅槃經佛母品
+  identifiers:
+    alt_id:
+    - W01n0015c
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW01/ZW01n0015c.xml
+    old_id: ZW01n0015c
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0020_000.yaml, hash: 'sha256:6aa72ed0d0b447bbb70ca24a59e4ccfe117800737400f98acda9e6938f62fb83'}
+  - {seq: 1, filename: KR6v0020_001.yaml, hash: 'sha256:e151167b662e1b309589a5fded4852bdffe66422ccde32445cd642815ea0ba25'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0020_000.markers.yaml, hash: 'sha256:9f4aa8b2bb1d13838c266ad0618a4aede41f1864b31d949479dbee3ff4764296'}
+  - {seq: 1, role: markers, filename: assets/KR6v0020_001.markers.yaml, hash: 'sha256:5ccdc980f09c42af209b15a87912bcd9cbb8282e70be18f04d8150b70990aef0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0020_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 錄文三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0020_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 753
+  label: 大般涅槃經佛母品
+  type: juan
+  level: 1
+hash: sha256:9a6782e398ab9c99c6bc82b0c0f63b0317ceaa1fc551305b05073f3f9fcb34e8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: ZW
