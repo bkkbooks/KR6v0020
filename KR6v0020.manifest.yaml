@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0020_000.yaml, hash: 'sha256:6aa72ed0d0b447bbb70ca24a59e4ccfe117800737400f98acda9e6938f62fb83'}
-  - {seq: 1, filename: KR6v0020_001.yaml, hash: 'sha256:e151167b662e1b309589a5fded4852bdffe66422ccde32445cd642815ea0ba25'}
+  - {seq: 0, filename: KR6v0020_000.yaml, hash: 'sha256:b1827c988bf0dae6bbdba7e5920b70a395f28113b66e09aaf2661c52a83f66f1'}
+  - {seq: 1, filename: KR6v0020_001.yaml, hash: 'sha256:8ed5f515f83d67ce049f1cf3c2f3428a7ae28e9b50f6ac69dda930671ae97d19'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0020_000.markers.yaml, hash: 'sha256:9f4aa8b2bb1d13838c266ad0618a4aede41f1864b31d949479dbee3ff4764296'}
-  - {seq: 1, role: markers, filename: assets/KR6v0020_001.markers.yaml, hash: 'sha256:5ccdc980f09c42af209b15a87912bcd9cbb8282e70be18f04d8150b70990aef0'}
+  - {seq: 0, role: markers, filename: assets/KR6v0020_000.markers.yaml, hash: 'sha256:2a4185845c3fb543a4c998992cc814673f0ee40dcf810a4f2dc79bc3ccfeba62'}
+  - {seq: 1, role: markers, filename: assets/KR6v0020_001.markers.yaml, hash: 'sha256:6171a69954d378b025def4fe333f12eb3152150dcb5b65d1ce341431507c03a0'}
 table_of_contents:
 - ref:
     seq: 0
@@ -42,9 +42,6 @@ table_of_contents:
   label: 大般涅槃經佛母品
   type: juan
   level: 1
-hash: sha256:9a6782e398ab9c99c6bc82b0c0f63b0317ceaa1fc551305b05073f3f9fcb34e8
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:398e582fb1f1d67729fa4b5495956d4e2a983b31a603c3bdc0aa470be1884346
 editions:
 - short: ZW
