@@ -1,8 +1,8 @@
 canonical_identifier: bkk:krp/KR6v0020/zw/v1/juan/0
 seq: 0
 front:
-  text: 錄文三
-  hash: sha256:a5c5ae88b90fbc0081f7134082d9a933181289e2ba4b7402da1642ee424e9016
+  text: 録文三
+  hash: sha256:0a4bf59d24a1575a38b287368f371c5fac00483d534d4642f929ef11854040b8
   markers:
   - {type: 其他, offset: 0, content: 錄文三, id: KR6v0020_ZW_000-mulu-1, level: '1'}
 body:
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/ZW/ZW01/ZW01n0015c.xml
     old_id: ZW01n0015c
-hash: sha256:b1827c988bf0dae6bbdba7e5920b70a395f28113b66e09aaf2661c52a83f66f1
+hash: sha256:6aa72ed0d0b447bbb70ca24a59e4ccfe117800737400f98acda9e6938f62fb83
