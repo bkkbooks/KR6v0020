@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6v0020/zw/v1/juan/0
 seq: 0
-front:
+body:
   text: 錄文三
   hash: sha256:a5c5ae88b90fbc0081f7134082d9a933181289e2ba4b7402da1642ee424e9016
   markers:
   - {type: 其他, offset: 0, content: 錄文三, id: KR6v0020_ZW_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 大般涅槃經佛母品
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/ZW/ZW01/ZW01n0015c.xml
     old_id: ZW01n0015c
-hash: sha256:b1827c988bf0dae6bbdba7e5920b70a395f28113b66e09aaf2661c52a83f66f1
+hash: sha256:599b8f8617c7a6a9653e9a10d41b97846dc9ec6d8c90d7906f00d3dd1cf20448

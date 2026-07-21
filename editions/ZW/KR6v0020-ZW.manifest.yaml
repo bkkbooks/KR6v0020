@@ -19,17 +19,17 @@ metadata:
     short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0020_000-ZW.yaml, hash: 'sha256:b1827c988bf0dae6bbdba7e5920b70a395f28113b66e09aaf2661c52a83f66f1'}
+  - {seq: 0, filename: KR6v0020_000-ZW.yaml, hash: 'sha256:599b8f8617c7a6a9653e9a10d41b97846dc9ec6d8c90d7906f00d3dd1cf20448'}
   - {seq: 1, filename: KR6v0020_001-ZW.yaml, hash: 'sha256:8ed5f515f83d67ce049f1cf3c2f3428a7ae28e9b50f6ac69dda930671ae97d19'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0020_000-ZW.markers.yaml, hash: 'sha256:874aca3928f32d8e3394fedef0dc462064c8bb7129a818d870704579b9550fa8'}
+  - {seq: 0, role: markers, filename: assets/KR6v0020_000-ZW.markers.yaml, hash: 'sha256:8feb81488591e88920a5c2a13db7fb644f7a98f5fcdfef130804ebd5840d1038'}
   - {seq: 1, role: markers, filename: assets/KR6v0020_001-ZW.markers.yaml, hash: 'sha256:72dbe9e84da0930fac9cbf59ebdf9e3f522e091ccf0993853ad0047251953671'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0020_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 錄文三
@@ -45,4 +45,4 @@ table_of_contents:
   label: 大般涅槃經佛母品
   type: juan
   level: 1
-hash: sha256:2d367c4cbbe383a0668b17890eeb9820852359118f59509f29e6162f1885167d
+hash: sha256:a7a2c9e3c6d2ff4f1f7496aef21717fa281b264b8b0fa1727e5b552ba899a416

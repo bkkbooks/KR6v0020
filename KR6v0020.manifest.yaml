@@ -16,17 +16,17 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0020_000.yaml, hash: 'sha256:6aa72ed0d0b447bbb70ca24a59e4ccfe117800737400f98acda9e6938f62fb83'}
+  - {seq: 0, filename: KR6v0020_000.yaml, hash: 'sha256:d0afeab74eeeaeafe6c130de51ba035a94c81871bc5394e7fc272279e7a2aff6'}
   - {seq: 1, filename: KR6v0020_001.yaml, hash: 'sha256:c0c82f2d5fa45a97cd19e64cade44b1032c774e2ae56e54f05ce4985202ea8bc'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0020_000.markers.yaml, hash: 'sha256:7b2206cb6527e4d27647e49818a4da0fc4f5b0c94ba3df17ee0ea213131dd360'}
+  - {seq: 0, role: markers, filename: assets/KR6v0020_000.markers.yaml, hash: 'sha256:0c4f94ea271e2734361083e4afed0d2beae93b8f837751edee99fd6c0a34e2b0'}
   - {seq: 1, role: markers, filename: assets/KR6v0020_001.markers.yaml, hash: 'sha256:a9262a3ab50cffe8c0423e5a81d3241f4a12f188b8460f79990994149245b851'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0020_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 錄文三
@@ -42,7 +42,7 @@ table_of_contents:
   label: 大般涅槃經佛母品
   type: juan
   level: 1
-hash: sha256:a2bc156302a092260d28cb5cbc404c4fbee85c283fc913efe8bf66c3602c3a90
+hash: sha256:df276c715e635f333d8a06eeb0692c0171ca1e117fd1dc466fa674df4ca0db94
 editions:
 - short: ZW
 mappings:
